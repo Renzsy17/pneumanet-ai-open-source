@@ -1,0 +1,43 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Frontend
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# PNEUMANET AI Model Files
+backend/models/*.h5
+backend/models/*.tflite
+
+# Backup archives
+*.zip
+*.rar
+*.7z
+
+# Python virtual environment
+backend/.venv/
+.venv/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
