@@ -27,7 +27,6 @@ Thumbs.db
 
 # PNEUMANET AI Model Files
 backend/models/*.h5
-backend/models/*.tflite
 
 # Backup archives
 *.zip
@@ -41,3 +40,6 @@ backend/.venv/
 # Python cache
 **/__pycache__/
 **/*.pyc
+
+
+!backend/models/pneumanet_model.tflite
