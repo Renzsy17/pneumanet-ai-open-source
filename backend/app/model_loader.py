@@ -57,8 +57,12 @@ class PneumanetModel:
 
         if self.model_format == "tflite":
             # Use the public TensorFlow Lite Interpreter API.
-            import tensorflow as tf
-            self.interpreter = tf.lite.Interpreter(model_path=str(self.model_path))
+            # Use the lightweight Google LiteRT Interpreter.
+from ai_edge_litert.interpreter import Interpreter
+
+self.interpreter = Interpreter(
+    model_path=str(self.model_path)
+)
             self.interpreter.allocate_tensors()
             self.input_details = self.interpreter.get_input_details()[0]
             self.output_details = self.interpreter.get_output_details()[0]
